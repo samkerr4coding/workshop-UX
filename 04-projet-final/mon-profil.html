@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - Projet Final</title>
+    <style>
+        /*
+        🎯 PROJET FINAL : Crée ta carte de profil personnelle !
+
+        Instructions :
+        1. Personnalise le contenu HTML avec TES informations
+        2. Modifie les couleurs CSS selon TES goûts
+        3. Ajoute des éléments si tu veux (hobbies, liens, etc.)
+
+        💡 Rappelle-toi des règles UX :
+        - Sois clair et lisible
+        - Utilise des couleurs qui vont bien ensemble
+        - Pense à l'utilisateur qui va voir ta page
+        */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            /* TODO: Change le dégradé avec tes couleurs préférées ! */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .carte {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            /* TODO: Change la couleur de la bordure */
+            border: 5px solid #667eea;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .nom {
+            /* TODO: Change la couleur de ton nom */
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .classe {
+            color: #667eea;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .bio {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .section-titre {
+            color: #333;
+            font-size: 18px;
+            margin: 20px 0 10px 0;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .hobby {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .liens {
+            margin-top: 20px;
+        }
+
+        .lien {
+            display: inline-block;
+            margin: 5px;
+            padding: 10px 20px;
+            background: #f0f0f0;
+            color: #333;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+
+        .lien:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="carte">
+        <!-- TODO: Remplace par ta photo ou garde l'image par défaut -->
+        <img src="https://via.placeholder.com/150" alt="Ma photo" class="photo">
+
+        <!-- TODO: Mets ton prénom et nom -->
+        <h1 class="nom">Prénom Nom</h1>
+
+        <!-- TODO: Ta classe -->
+        <p class="classe">📚 Élève de 3ème</p>
+
+        <!-- TODO: Écris une courte bio sur toi -->
+        <p class="bio">
+            Passionné(e) par [tes passions]. J'aime [ce que tu aimes]
+            et je rêve de [ton rêve] ! 🚀
+        </p>
+
+        <h2 class="section-titre">🎮 Mes hobbies</h2>
+        <div class="hobbies">
+            <!-- TODO: Remplace par tes vrais hobbies -->
+            <span class="hobby">🎮 Gaming</span>
+            <span class="hobby">🎵 Musique</span>
+            <span class="hobby">⚽ Sport</span>
+            <span class="hobby">📖 Lecture</span>
+            <span class="hobby">💻 Code</span>
+        </div>
+
+        <h2 class="section-titre">🔗 Mes liens</h2>
+        <div class="liens">
+            <!-- TODO: Ajoute tes propres liens -->
+            <a href="#" class="lien">📸 Instagram</a>
+            <a href="#" class="lien">🎵 Spotify</a>
+            <a href="#" class="lien">🎮 Discord</a>
+        </div>
+
+        <p class="footer">Créé lors de l'atelier Web & UX 🎨</p>
+    </div>
+</body>
+</html>
+

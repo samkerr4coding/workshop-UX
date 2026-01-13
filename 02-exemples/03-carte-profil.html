@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de profil</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .carte-profil {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .photo-profil {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #667eea;
+            margin-bottom: 15px;
+        }
+
+        .nom {
+            color: #333;
+            margin: 10px 0 5px 0;
+            font-size: 24px;
+        }
+
+        .bio {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-nombre {
+            font-size: 20px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .bouton {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .bouton:hover {
+            transform: scale(1.05);
+        }
+
+        .reseaux {
+            margin-top: 20px;
+        }
+
+        .reseaux a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="carte-profil">
+        <img src="https://via.placeholder.com/120" alt="Photo de profil" class="photo-profil">
+
+        <h1 class="nom">Alex Dupont</h1>
+        <p class="bio">Élève de 3ème passionné par le code et le design 🚀</p>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-nombre">42</div>
+                <div class="stat-label">Projets</div>
+            </div>
+            <div class="stat">
+                <div class="stat-nombre">128</div>
+                <div class="stat-label">Amis</div>
+            </div>
+            <div class="stat">
+                <div class="stat-nombre">15</div>
+                <div class="stat-label">Badges</div>
+            </div>
+        </div>
+
+        <button class="bouton">Suivre</button>
+
+        <div class="reseaux">
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+            <a href="#">💼</a>
+        </div>
+    </div>
+</body>
+</html>
+
