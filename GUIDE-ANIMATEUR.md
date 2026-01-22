@@ -1,97 +1,94 @@
-# 📋 Guide de l'animateur - Atelier UX & Web
+# 🧑‍🏫 Guide animateur – Atelier UX & Web (collégiens)
 
-## Informations pratiques
-
-- **Durée totale** : 2h (avec pauses)
-- **Public** : Collégiens 3ème
-- **Matériel nécessaire** : 
-  - Ordinateurs avec navigateur web
-  - Éditeur de texte (VS Code, Notepad++, ou même Bloc-notes)
+Ce guide vous aide à animer un atelier d’initiation centré sur l’UX, le HTML (structure) et le CSS (style). Simple, concret, motivant.
 
 ---
 
-## Déroulé de l'atelier
+## Objectifs pédagogiques
+- Distinguer UX vs UI, HTML (structure) vs CSS (style).
+- Créer une page HTML minimale et compréhensible.
+- Appliquer un style CSS externe et lisible.
+- Présenter une “carte de profil” simple et accessible.
 
-### ⏱️ 0:00 - 0:15 | Introduction (15 min)
-
-1. Présentation de l'atelier
-2. Tour de table rapide
-3. Question d'accroche : "C'est quoi un site web bien fait selon vous ?"
-
-### ⏱️ 0:15 - 0:35 | Partie UX (20 min)
-
-1. Présenter le cours `01-cours/01-introduction-ux.md`
-2. Montrer des exemples de bons/mauvais designs
-3. **Exercice** : Créer un persona sur papier (10 min)
-
-### ⏱️ 0:35 - 0:40 | Pause (5 min)
-
-### ⏱️ 0:40 - 1:00 | Partie HTML (20 min)
-
-1. Présenter le cours `01-cours/02-bases-html.md`
-2. Montrer l'exemple `02-exemples/01-page-simple.html`
-3. **Exercice** : `03-exercices/exercice1-html.html` (10 min)
-
-### ⏱️ 1:00 - 1:20 | Partie CSS (20 min)
-
-1. Présenter le cours `01-cours/03-bases-css.md`
-2. Montrer les exemples avec style
-3. **Exercice** : `03-exercices/exercice2-css.html` (10 min)
-
-### ⏱️ 1:20 - 1:25 | Pause (5 min)
-
-### ⏱️ 1:25 - 1:55 | Projet final (30 min)
-
-1. Présenter la carte de profil exemple
-2. Distribuer le template `04-projet-final/mon-profil.html`
-3. Laisser les élèves personnaliser
-4. Passer dans les rangs pour aider
-
-### ⏱️ 1:55 - 2:00 | Conclusion (5 min)
-
-1. Montrer quelques réalisations
-2. Ressources pour continuer
-3. Questions/Réponses
+## Public, durée, format
+- Public : collégiens (niveau 3ᵉ)
+- Durée : 2 h (4 x 30 min). Possibles variantes 1 h / 3 h.
+- Modalités : démonstrations courtes → guidé → autonomie.
 
 ---
 
-## Conseils pédagogiques
-
-### ✅ À faire
-
-- Encourager l'expérimentation
-- Valoriser les erreurs (on apprend en se trompant)
-- Montrer les outils de développement (F12)
-- Adapter le rythme au groupe
-
-### ❌ À éviter
-
-- Aller trop vite
-- Utiliser trop de jargon technique
-- Critiquer les designs des élèves
-
----
-
-## Ressources pour aller plus loin
-
-À partager avec les élèves motivés :
-
-- **FreeCodeCamp** : https://www.freecodecamp.org/
-- **Codecademy** : https://www.codecademy.com/
-- **MDN Web Docs** : https://developer.mozilla.org/fr/
+## Déroulé conseillé (2 h)
+1) 0:00–0:05 • Brise-glace (tour de table)  
+   « Quel site/app vous aimez et pourquoi ? » → mots clés UX : utile, simple, agréable.
+2) 0:05–0:25 • UX en 20 min  
+   - Définitions : UX, UI, persona, parcours.  
+   - Activité : 1 persona (prénom, objectifs, contraintes) + 3 étapes d’un mini-parcours.
+3) 0:25–0:55 • HTML en 30 min  
+   - Balises de base : `<!DOCTYPE>`, `<html>`, `<head>`, `<body>`, `<h1>`, `<p>`, `<img alt>`, `<a>`.  
+   - Activité : construire une page minimale structurée.
+4) 0:55–1:25 • CSS en 30 min  
+   - Sélecteurs, couleurs, tailles, marges. Lien vers un fichier CSS externe.  
+   - Activité : appliquer des styles simples et lisibles.
+5) 1:25–2:00 • Mini-projet (profil)  
+   - Photo (avec `alt`), titre, bio courte, 2 liens.  
+   - Partage et retours positifs.
 
 ---
 
-## Dépannage courant
-
-| Problème | Solution |
-|----------|----------|
-| La page ne s'affiche pas | Vérifier l'extension .html |
-| Le CSS ne marche pas | Vérifier les accolades et points-virgules |
-| L'image ne s'affiche pas | Vérifier le chemin du fichier |
-| Caractères bizarres | Ajouter `<meta charset="UTF-8">` |
+## Matériel
+- Ordinateurs avec navigateur et éditeur de code.  
+- Projet ouvert (dossiers `01-cours`, `02-exemples`, `03-exercices`, `04-projet-final`).  
+- Feuille CSS commune : `01-cours/styles/ux-workshop.css`.
 
 ---
 
-Bon atelier ! 🚀
+## Posture & rituels d’animation
+- Montrer → Faire avec → Laisser faire.  
+- Reformuler en langage simple, valider souvent la compréhension.  
+- Rituel « 1 minute questions » après chaque démo.  
+- Valoriser les essais, normaliser l’erreur.
 
+---
+
+## Inclusion & accessibilité (a11y)
+- Consignes en étapes, exemples visuels, polices lisibles (≥16px).  
+- Contrastes suffisants, textes alignés à gauche, attribut `alt` sur les images.  
+- Favoriser l’entraide en binômes hétérogènes.
+
+---
+
+## Différenciation pédagogique
+- En soutien : page HTML préremplie à compléter ; palette de couleurs suggérée.  
+- Avancés : classes CSS personnalisées, `display: flex;` pour un layout simple ; responsive léger.
+
+---
+
+## Évaluation rapide (barème indicatif /10)
+- Structure HTML (3) • Style CSS (3) • Clarté UX (3) • Accessibilité (1).
+
+---
+
+## Scripts utiles (exemples de formulations)
+- « HTML, c’est le squelette. CSS, ce sont les vêtements. »  
+- « Commence par le contenu, puis seulement le style. »  
+- « Un seul `<h1>` par page ; pense au `alt` de tes images. »
+
+---
+
+## Problèmes fréquents & parades
+- Fichier CSS non appliqué → vérifier le chemin relatif et l’orthographe.  
+- Image cassée → vérifier `src` et fournir un `alt` parlant.  
+- Texte illisible → augmenter la taille (`≥16px`), améliorer le contraste.  
+- Mise en page serrée → utiliser `margin` et `padding`.
+
+---
+
+## Mini-glossaire
+- **UX (User Experience)** : expérience vécue par l’utilisateur (utile, simple, agréable).  
+- **UI (User Interface)** : apparence et éléments visibles (boutons, couleurs).  
+- **HTML** : structure de la page (titres, paragraphes, images, liens).  
+- **CSS** : style (couleurs, polices, espacements, position).  
+- **Persona** : utilisateur fictif pour guider les choix.  
+- **Responsive** : s’adapte aux écrans.
+
+Pour plus de définitions, voir `GLOSSAIRE.md`.

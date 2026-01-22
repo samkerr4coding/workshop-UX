@@ -1,0 +1,44 @@
+/* 🎯 EXERCICE 2 : Complète ces règles CSS dans ce fichier (pas dans le HTML !) */
+
+body {
+    /* TODO: Change la police en "Arial" */
+    font-family: [???];
+
+    /* TODO: Ajoute une couleur de fond gris clair (#f5f5f5) */
+    background-color: [???];
+
+    padding: 20px;
+}
+
+h1 {
+    /* TODO: Change la couleur du titre en bleu (#3498db) */
+    color: [???];
+
+    /* TODO: Centre le texte */
+    text-align: [???];
+}
+
+.boite {
+    /* TODO: Ajoute un fond blanc */
+    background-color: [???];
+
+    /* TODO: Ajoute un padding de 20px */
+    padding: [???];
+
+    /* TODO: Ajoute des coins arrondis de 10px */
+    border-radius: [???];
+
+    /* TODO: Ajoute une bordure de 2px solid #3498db */
+    border: [???];
+
+    margin: 20px 0;
+}
+
+.important {
+    /* TODO: Mets le texte en gras */
+    font-weight: [???];
+
+    /* TODO: Change la couleur en rouge (#e74c3c) */
+    color: [???];
+}
+

@@ -4,53 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page avec du style</title>
-    <style>
-        /* Style du corps de la page */
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f0f0;
-            margin: 0;
-            padding: 20px;
-        }
-
-        /* Style du titre principal */
-        h1 {
-            color: #3498db;
-            text-align: center;
-        }
-
-        /* Style des paragraphes */
-        p {
-            color: #333;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-
-        /* Une classe pour les éléments importants */
-        .important {
-            color: #e74c3c;
-            font-weight: bold;
-        }
-
-        /* Style pour les liens */
-        a {
-            color: #9b59b6;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        /* Une boîte stylée */
-        .boite {
-            background-color: white;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-    </style>
+    <link rel="stylesheet" href="styles/page-avec-style.css">
 </head>
 <body>
     <h1>🎨 Ma page avec du style !</h1>
@@ -63,10 +17,10 @@
 
     <div class="boite">
         <h2>Les couleurs utilisées</h2>
-        <ul>
-            <li style="color: #3498db;">Bleu pour les titres</li>
-            <li style="color: #e74c3c;">Rouge pour les éléments importants</li>
-            <li style="color: #9b59b6;">Violet pour les liens</li>
+        <ul class="couleurs">
+            <li class="bleu">Bleu pour les titres</li>
+            <li class="rouge">Rouge pour les éléments importants</li>
+            <li class="violet">Violet pour les liens</li>
         </ul>
     </div>
 
@@ -77,4 +31,3 @@
 
 </body>
 </html>
-

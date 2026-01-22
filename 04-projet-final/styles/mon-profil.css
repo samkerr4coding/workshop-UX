@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.carte {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #667eea;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.nom { color: #333; font-size: 28px; margin-bottom: 5px; }
+.classe { color: #667eea; font-size: 16px; margin-bottom: 15px; }
+.bio { color: #666; font-size: 14px; line-height: 1.6; margin-bottom: 25px; }
+
+.section-titre {
+    color: #333; font-size: 18px; margin: 20px 0 10px 0;
+    border-bottom: 2px solid #eee; padding-bottom: 5px;
+}
+
+.hobbies { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px; }
+.hobby { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 8px 15px; border-radius: 20px; font-size: 12px; }
+
+.liens { margin-top: 20px; }
+.lien { display: inline-block; margin: 5px; padding: 10px 20px; background: #f0f0f0; color: #333; text-decoration: none; border-radius: 10px; transition: all 0.3s; }
+.lien:hover { background: #667eea; color: white; transform: translateY(-2px); }
+
+.footer { margin-top: 30px; color: #999; font-size: 12px; }
+

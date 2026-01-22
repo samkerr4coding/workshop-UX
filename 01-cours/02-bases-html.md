@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="styles/ux-workshop.css">
+
 # 🏗️ Les bases du HTML
 
 ## C'est quoi le HTML ?
@@ -107,5 +109,22 @@ Une balise s'écrit entre `< >` et a généralement une ouverture et une fermetu
 | `<ul>` / `<ol>` | Listes |
 | `<div>` | Conteneur |
 
-Passe maintenant au cours suivant : **03-bases-css.md** →
+---
 
+## 🧑‍🏫 Guide animateur – Bases HTML
+- Objectif : comprendre la structure d’une page.
+- Démarrez par l’analogie « squelette (HTML) vs vêtements (CSS) ».
+- Faites créer une page minimale : `<!DOCTYPE>`, `<html>`, `<head>`, `<body>`, `<h1>`, `<p>`.
+- Encouragez : un seul `<h1>` par page, toujours un `alt` pour `<img>`.
+
+---
+
+## 📘 Mini-glossaire
+- **HTML** : structure de la page (titres, paragraphes, images).
+- **Balise** : mot-clé entre `< >` qui encadre du contenu.
+- **Attribut** : info sur une balise (ex. `href`, `src`, `alt`).
+- **Squelette** : analogie du HTML, la base qui tient tout.
+
+Pour plus de définitions, voir le fichier `GLOSSAIRE.md`.
+
+Passe maintenant au cours suivant : **03-bases-css.md** →

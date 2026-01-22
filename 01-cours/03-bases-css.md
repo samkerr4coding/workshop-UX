@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="styles/ux-workshop.css">
+
 # 🎨 Les bases du CSS
 
 ## C'est quoi le CSS ?
@@ -107,6 +109,23 @@ border-radius: 10px;              /* Coins arrondis */
 
 ---
 
+## 🔗 Lier un fichier CSS externe (recommandé ✅)
+
+1) Crée un fichier `styles/ux-workshop.css` (ou utilise celui fourni dans `01-cours/styles/ux-workshop.css`).
+2) Dans ton fichier HTML, ajoute ceci dans `<head>` :
+
+```html
+<link rel="stylesheet" href="styles/ux-workshop.css">
+```
+
+Si ton HTML est dans un autre dossier (ex. `04-projet-final/mon-profil.html`), utilise un **chemin relatif** adapté, par exemple :
+
+```html
+<link rel="stylesheet" href="../01-cours/styles/ux-workshop.css">
+```
+
+---
+
 ## Les sélecteurs
 
 ```css
@@ -147,5 +166,27 @@ En HTML :
 | `padding` | Espace intérieur |
 | `border` | Bordure |
 
-Tu es prêt pour les exemples ! Va dans le dossier **02-exemples** →
+---
 
+## 🧑‍🏫 Guide animateur – Bases CSS
+- Objectif : donner du style sans complexité (couleurs, tailles, marges).
+- Déroulé :
+  1. Faire modifier la couleur d’un `h1` → succès rapide (motivation).
+  2. Introduire `class` et `.ma-classe { ... }` → styliser un bloc précis.
+  3. Travailler `margin` vs `padding` avec une boîte colorée → visualiser l’écart.
+  4. Finir par un mini-défi (rendre une carte lisible et jolie).
+- Inclusion : proposer une palette simple et des tailles lisibles (≥ 16px).
+- A11y : insister sur le contraste et l’alignement du texte (gauche pour les paragraphes).
+
+---
+
+## 📘 Mini-glossaire
+- **CSS** : style d’une page (couleurs, polices, espacements, position).
+- **Sélecteur** : ce qu’on vise (ex. `h1`, `.carte`, `#titre`).
+- **Classe** : étiquette réutilisable sur plusieurs éléments (ex. `class="carte"`).
+- **Propriété** : ce qu’on change (ex. `color`, `font-size`, `margin`).
+- **Valeur** : le réglage (ex. `blue`, `20px`, `center`).
+
+Pour plus de définitions, voir `GLOSSAIRE.md`.
+
+Tu es prêt pour les exemples ! Va dans le dossier **02-exemples** →
